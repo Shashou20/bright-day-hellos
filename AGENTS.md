@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Cart state lives in localStorage via CartProvider (src/lib/cart.tsx); checkout sends the order to WhatsApp — user rejected Shopify, no backend needed.
